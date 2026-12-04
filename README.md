@@ -1,6 +1,5 @@
 # Smart-Traffic-Light-Controller
 FSM-Based Smart Traffic Light Controller using Verilog HDL
-# Smart Traffic Light Controller using Verilog HDL
 
 ## Project Overview
 
